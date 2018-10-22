@@ -1,8 +1,8 @@
 FTP -> Unencrypted  Remedy -> SFTP that has encrypted data.
 
-HTTP -> Stuff at Risk -> Session Cookie  (suPHP)
+HTTP -> Stuff at Risk -> Session Cookie  (suPHP -> allows users to execute who had created it)
 
-                      -> 
+                      -> WSGI
 
 httpd, Apache, nobody -> Only account that can be compromised but not the root -> Disadvantage of running through root.
 
