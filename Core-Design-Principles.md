@@ -36,3 +36,6 @@ $n        <             $l
 
                                              low   postpone
 
+
+Cohesive Code -> Do one thing and just one thing 
+
